@@ -1,0 +1,5 @@
+qiskit>=1.2
+qiskit-aer>=0.15
+numpy
+matplotlib
+pyserial      # only for tools/uart_reader.py --port
