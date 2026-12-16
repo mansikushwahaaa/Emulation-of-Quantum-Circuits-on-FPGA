@@ -1,0 +1,2 @@
+C  24-bit INV_SQRT2 = 2965822: H|0> amplitude 2965822 error +2.859e-07
+C  24-bit INV_SQRT2 = 2965821: H|0> amplitude 2965821 error +4.750e-08
