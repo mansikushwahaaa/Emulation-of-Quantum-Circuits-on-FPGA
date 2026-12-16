@@ -1,0 +1,9 @@
+# Yosys 0.33 synth_xilinx (xc7) ESTIMATES - not Vivado numbers. Run scripts/sweep_qgate.tcl in Vivado for the paper.
+# qgate_core, PIPE_STAGES=3, ROUND_MODE=0 (baseline 16-bit H stage for reference: Vivado 64 LUT / 4 DSP)
+WIDTH=8 GENERIC_U=0  LUT=348  FF=42  DSP48E1=4
+WIDTH=16 GENERIC_U=0  LUT=680  FF=74  DSP48E1=4
+WIDTH=24 GENERIC_U=0  LUT=975  FF=106  DSP48E1=8
+WIDTH=8 GENERIC_U=1  LUT=502  FF=44  DSP48E1=20
+WIDTH=16 GENERIC_U=1  LUT=888  FF=76  DSP48E1=20
+WIDTH=24 GENERIC_U=1  LUT=1648  FF=380  DSP48E1=40
+qsv_engine N=4 W=16 PIPE=3 (incl. qgate_core with generic U): LUT=2212 FF=957 DSP48E1=20
