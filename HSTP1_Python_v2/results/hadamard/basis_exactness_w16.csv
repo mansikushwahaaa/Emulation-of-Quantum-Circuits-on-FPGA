@@ -1,0 +1,51 @@
+n,variant,exact
+1,"v1.0 (scaled, truncate)",0
+1,"scaled, round-half-up",0
+1,"scaled, convergent",0
+1,"EXACT, round-half-up",0
+1,"EXACT, convergent",0
+2,"v1.0 (scaled, truncate)",0
+2,"scaled, round-half-up",1
+2,"scaled, convergent",1
+2,"EXACT, round-half-up",1
+2,"EXACT, convergent",1
+3,"v1.0 (scaled, truncate)",0
+3,"scaled, round-half-up",0
+3,"scaled, convergent",0
+3,"EXACT, round-half-up",0
+3,"EXACT, convergent",0
+4,"v1.0 (scaled, truncate)",0
+4,"scaled, round-half-up",0
+4,"scaled, convergent",0
+4,"EXACT, round-half-up",1
+4,"EXACT, convergent",1
+5,"v1.0 (scaled, truncate)",0
+5,"scaled, round-half-up",0
+5,"scaled, convergent",0
+5,"EXACT, round-half-up",0
+5,"EXACT, convergent",0
+6,"v1.0 (scaled, truncate)",0
+6,"scaled, round-half-up",1
+6,"scaled, convergent",1
+6,"EXACT, round-half-up",1
+6,"EXACT, convergent",1
+7,"v1.0 (scaled, truncate)",0
+7,"scaled, round-half-up",0
+7,"scaled, convergent",0
+7,"EXACT, round-half-up",0
+7,"EXACT, convergent",0
+8,"v1.0 (scaled, truncate)",0
+8,"scaled, round-half-up",1
+8,"scaled, convergent",1
+8,"EXACT, round-half-up",1
+8,"EXACT, convergent",1
+9,"v1.0 (scaled, truncate)",0
+9,"scaled, round-half-up",0
+9,"scaled, convergent",0
+9,"EXACT, round-half-up",0
+9,"EXACT, convergent",0
+10,"v1.0 (scaled, truncate)",0
+10,"scaled, round-half-up",1
+10,"scaled, convergent",1
+10,"EXACT, round-half-up",1
+10,"EXACT, convergent",1
