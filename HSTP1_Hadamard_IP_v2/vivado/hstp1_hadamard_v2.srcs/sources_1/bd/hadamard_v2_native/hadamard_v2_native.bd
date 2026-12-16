@@ -1,0 +1,287 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xA3A2863A3ECB29EC",
+      "device": "xc7a12tcpg238-3",
+      "name": "hadamard_v2_native",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2019.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "hadamard_core_0": ""
+    },
+    "ports": {
+      "a_im_0": {
+        "direction": "I",
+        "left": "23",
+        "right": "0"
+      },
+      "a_re_0": {
+        "direction": "I",
+        "left": "23",
+        "right": "0"
+      },
+      "b_im_0": {
+        "direction": "I",
+        "left": "23",
+        "right": "0"
+      },
+      "b_re_0": {
+        "direction": "I",
+        "left": "23",
+        "right": "0"
+      },
+      "clk_0": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "hadamard_v2_native_clk_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          }
+        }
+      },
+      "in_last_0": {
+        "direction": "I"
+      },
+      "in_op_0": {
+        "direction": "I",
+        "left": "2",
+        "right": "0"
+      },
+      "in_ready_0": {
+        "direction": "O"
+      },
+      "in_user_0": {
+        "direction": "I",
+        "left": "7",
+        "right": "0"
+      },
+      "in_valid_0": {
+        "direction": "I"
+      },
+      "out_a_im_0": {
+        "direction": "O",
+        "left": "23",
+        "right": "0"
+      },
+      "out_a_re_0": {
+        "direction": "O",
+        "left": "23",
+        "right": "0"
+      },
+      "out_b_im_0": {
+        "direction": "O",
+        "left": "23",
+        "right": "0"
+      },
+      "out_b_re_0": {
+        "direction": "O",
+        "left": "23",
+        "right": "0"
+      },
+      "out_last_0": {
+        "direction": "O"
+      },
+      "out_op_0": {
+        "direction": "O",
+        "left": "2",
+        "right": "0"
+      },
+      "out_ovf_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "out_ready_0": {
+        "direction": "I"
+      },
+      "out_user_0": {
+        "direction": "O",
+        "left": "7",
+        "right": "0"
+      },
+      "out_valid_0": {
+        "direction": "O"
+      },
+      "rst_n_0": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "hadamard_core_0": {
+        "vlnv": "pccoe.edu:hstp1:hadamard_core:2.0",
+        "xci_name": "hadamard_v2_native_hadamard_core_0_0",
+        "parameters": {
+          "FRAC_BITS": {
+            "value": "22"
+          },
+          "PIPE_STAGES": {
+            "value": "3"
+          },
+          "ROUND_MODE": {
+            "value": "2"
+          },
+          "SATURATE": {
+            "value": "1"
+          },
+          "WIDTH": {
+            "value": "24"
+          }
+        }
+      }
+    },
+    "nets": {
+      "a_im_0_1": {
+        "ports": [
+          "a_im_0",
+          "hadamard_core_0/a_im"
+        ]
+      },
+      "a_re_0_1": {
+        "ports": [
+          "a_re_0",
+          "hadamard_core_0/a_re"
+        ]
+      },
+      "b_im_0_1": {
+        "ports": [
+          "b_im_0",
+          "hadamard_core_0/b_im"
+        ]
+      },
+      "b_re_0_1": {
+        "ports": [
+          "b_re_0",
+          "hadamard_core_0/b_re"
+        ]
+      },
+      "clk_0_1": {
+        "ports": [
+          "clk_0",
+          "hadamard_core_0/clk"
+        ]
+      },
+      "in_last_0_1": {
+        "ports": [
+          "in_last_0",
+          "hadamard_core_0/in_last"
+        ]
+      },
+      "in_op_0_1": {
+        "ports": [
+          "in_op_0",
+          "hadamard_core_0/in_op"
+        ]
+      },
+      "hadamard_core_0_in_ready": {
+        "ports": [
+          "hadamard_core_0/in_ready",
+          "in_ready_0"
+        ]
+      },
+      "in_user_0_1": {
+        "ports": [
+          "in_user_0",
+          "hadamard_core_0/in_user"
+        ]
+      },
+      "in_valid_0_1": {
+        "ports": [
+          "in_valid_0",
+          "hadamard_core_0/in_valid"
+        ]
+      },
+      "hadamard_core_0_out_a_im": {
+        "ports": [
+          "hadamard_core_0/out_a_im",
+          "out_a_im_0"
+        ]
+      },
+      "hadamard_core_0_out_a_re": {
+        "ports": [
+          "hadamard_core_0/out_a_re",
+          "out_a_re_0"
+        ]
+      },
+      "hadamard_core_0_out_b_im": {
+        "ports": [
+          "hadamard_core_0/out_b_im",
+          "out_b_im_0"
+        ]
+      },
+      "hadamard_core_0_out_b_re": {
+        "ports": [
+          "hadamard_core_0/out_b_re",
+          "out_b_re_0"
+        ]
+      },
+      "hadamard_core_0_out_last": {
+        "ports": [
+          "hadamard_core_0/out_last",
+          "out_last_0"
+        ]
+      },
+      "hadamard_core_0_out_op": {
+        "ports": [
+          "hadamard_core_0/out_op",
+          "out_op_0"
+        ]
+      },
+      "hadamard_core_0_out_ovf": {
+        "ports": [
+          "hadamard_core_0/out_ovf",
+          "out_ovf_0"
+        ]
+      },
+      "out_ready_0_1": {
+        "ports": [
+          "out_ready_0",
+          "hadamard_core_0/out_ready"
+        ]
+      },
+      "hadamard_core_0_out_user": {
+        "ports": [
+          "hadamard_core_0/out_user",
+          "out_user_0"
+        ]
+      },
+      "hadamard_core_0_out_valid": {
+        "ports": [
+          "hadamard_core_0/out_valid",
+          "out_valid_0"
+        ]
+      },
+      "rst_n_0_1": {
+        "ports": [
+          "rst_n_0",
+          "hadamard_core_0/rst_n"
+        ]
+      }
+    }
+  }
+}
