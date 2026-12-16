@@ -1,0 +1,113 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xE90B6D37E90B6D37",
+      "device": "xc7a12tcpg238-3",
+      "name": "hadamard_ip",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2019.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "hadamard_stage_confi_0": ""
+    },
+    "ports": {
+      "a_re_0": {
+        "direction": "I",
+        "left": "23",
+        "right": "0"
+      },
+      "a_im_0": {
+        "direction": "I",
+        "left": "23",
+        "right": "0"
+      },
+      "b_re_0": {
+        "direction": "I",
+        "left": "23",
+        "right": "0"
+      },
+      "b_im_0": {
+        "direction": "I",
+        "left": "23",
+        "right": "0"
+      },
+      "out_a_re_0": {
+        "direction": "O",
+        "left": "23",
+        "right": "0"
+      },
+      "out_a_im_0": {
+        "direction": "O",
+        "left": "23",
+        "right": "0"
+      },
+      "out_b_re_0": {
+        "direction": "O",
+        "left": "23",
+        "right": "0"
+      },
+      "out_b_im_0": {
+        "direction": "O",
+        "left": "23",
+        "right": "0"
+      }
+    },
+    "components": {
+      "hadamard_stage_confi_0": {
+        "vlnv": "xilinx.com:ip:hadamard_stage_configurable:1.0",
+        "xci_name": "hadamard_ip_hadamard_stage_confi_0_0"
+      }
+    },
+    "nets": {
+      "a_re_0_1": {
+        "ports": [
+          "a_re_0",
+          "hadamard_stage_confi_0/a_re"
+        ]
+      },
+      "a_im_0_1": {
+        "ports": [
+          "a_im_0",
+          "hadamard_stage_confi_0/a_im"
+        ]
+      },
+      "b_re_0_1": {
+        "ports": [
+          "b_re_0",
+          "hadamard_stage_confi_0/b_re"
+        ]
+      },
+      "b_im_0_1": {
+        "ports": [
+          "b_im_0",
+          "hadamard_stage_confi_0/b_im"
+        ]
+      },
+      "hadamard_stage_confi_0_out_a_re": {
+        "ports": [
+          "hadamard_stage_confi_0/out_a_re",
+          "out_a_re_0"
+        ]
+      },
+      "hadamard_stage_confi_0_out_a_im": {
+        "ports": [
+          "hadamard_stage_confi_0/out_a_im",
+          "out_a_im_0"
+        ]
+      },
+      "hadamard_stage_confi_0_out_b_re": {
+        "ports": [
+          "hadamard_stage_confi_0/out_b_re",
+          "out_b_re_0"
+        ]
+      },
+      "hadamard_stage_confi_0_out_b_im": {
+        "ports": [
+          "hadamard_stage_confi_0/out_b_im",
+          "out_b_im_0"
+        ]
+      }
+    }
+  }
+}
