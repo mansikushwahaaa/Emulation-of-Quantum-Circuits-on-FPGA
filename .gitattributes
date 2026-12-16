@@ -1,0 +1,10 @@
+# Identify the hand-written hardware and model sources explicitly.
+*.v linguist-language=Verilog linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.tcl linguist-language=Tcl
+# Vivado output products and packaged duplicates are not authored RTL.
+**/*.srcs/** linguist-generated=true
+**/ip_repo/**/src/** linguist-generated=true
+**/ip_repo/**/xgui/** linguist-generated=true
+HSTP1_Hadamard_IP_v2/python/** linguist-vendored=true
+**/results/** linguist-generated=true

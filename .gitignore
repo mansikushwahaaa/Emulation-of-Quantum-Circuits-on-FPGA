@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.Xil/
+*.jou
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.ip_user_files/
+.venv/
